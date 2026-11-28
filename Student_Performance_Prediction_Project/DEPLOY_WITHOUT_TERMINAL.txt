@@ -1,0 +1,34 @@
+PUBLISH YOUR STUDENT PERFORMANCE PREDICTION WEBSITE (NO TERMINAL)
+
+PART A — PUBLISH THE PROJECT TO GITHUB USING GITHUB DESKTOP
+1. Download and extract this project ZIP.
+2. Install GitHub Desktop from https://desktop.github.com/
+3. Open GitHub Desktop and sign in to your GitHub account.
+4. Choose File > Add Local Repository.
+5. Click Choose... and select the extracted Student_Performance_Prediction_Project folder.
+   If it says this is not a Git repository, choose the option to create a repository there.
+6. In the summary box, enter: Initial Student Performance Prediction project.
+7. Click Commit to main.
+8. Click Publish repository.
+9. Set the repository name to: student-performance-prediction
+10. UNCHECK "Keep this code private" so the repository is public.
+11. Click Publish Repository.
+
+PART B — DEPLOY ON STREAMLIT COMMUNITY CLOUD
+1. Open https://share.streamlit.io/
+2. Sign in with GitHub and authorize Streamlit if asked.
+3. Click Create app / New app.
+4. Choose the repository: your-github-username/student-performance-prediction
+5. Branch: main
+6. Main file path: app.py
+7. Click Deploy.
+
+The app.py file automatically trains the models on the cloud if model files are missing.
+The first deployment may take a few minutes. When it finishes, Streamlit shows your website URL.
+Save that URL and open it in Chrome for your teacher.
+
+IMPORTANT
+- Do not upload passwords, API keys, or private student data.
+- This project uses synthetic student data for demonstration.
+- If deployment fails, open the Streamlit app's Manage app > Logs and share the error screenshot.
+- You can update the website later by opening GitHub Desktop, adding changes, committing, and pushing.

@@ -1,0 +1,53 @@
+{
+  "dataset_rows": 1000,
+  "train_rows": 800,
+  "test_rows": 200,
+  "regression": {
+    "Linear Regression": {
+      "R2": 0.7847,
+      "MAE": 4.2219,
+      "RMSE": 5.3929
+    },
+    "Decision Tree": {
+      "R2": 0.5204,
+      "MAE": 6.4975,
+      "RMSE": 8.0488
+    },
+    "Random Forest": {
+      "R2": 0.7231,
+      "MAE": 5.0176,
+      "RMSE": 6.1158
+    }
+  },
+  "classification": {
+    "Logistic Regression": {
+      "Accuracy": 0.865,
+      "Precision": 0.8723,
+      "Recall": 0.9318,
+      "F1-score": 0.9011
+    },
+    "Decision Tree": {
+      "Accuracy": 0.77,
+      "Precision": 0.8308,
+      "Recall": 0.8182,
+      "F1-score": 0.8244
+    },
+    "Random Forest": {
+      "Accuracy": 0.815,
+      "Precision": 0.8105,
+      "Recall": 0.9394,
+      "F1-score": 0.8702
+    }
+  },
+  "best_regression_model": "Linear Regression",
+  "best_classification_model": "Logistic Regression",
+  "features": [
+    "attendance",
+    "study_hours",
+    "previous_marks",
+    "assignment_score",
+    "sleep_hours",
+    "parental_support"
+  ],
+  "note": "Synthetic dataset; results are for demonstration only."
+}

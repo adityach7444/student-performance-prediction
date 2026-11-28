@@ -1,0 +1,26 @@
+Return code: 0
+
+\n=== STUDENT PERFORMANCE PREDICTION SYSTEM ===
+Dataset: 1000 synthetic student records; missing values: 0
+\nREGRESSION RESULTS
+Linear Regression {'R2': 0.7847, 'MAE': 4.2219, 'RMSE': 5.3929}
+Decision Tree {'R2': 0.5204, 'MAE': 6.4975, 'RMSE': 8.0488}
+Random Forest {'R2': 0.7231, 'MAE': 5.0176, 'RMSE': 6.1158}
+\nCLASSIFICATION RESULTS
+Logistic Regression {'Accuracy': 0.865, 'Precision': 0.8723, 'Recall': 0.9318, 'F1-score': 0.9011}
+Decision Tree {'Accuracy': 0.77, 'Precision': 0.8308, 'Recall': 0.8182, 'F1-score': 0.8244}
+Random Forest {'Accuracy': 0.815, 'Precision': 0.8105, 'Recall': 0.9394, 'F1-score': 0.8702}
+\nSaved dataset, model metrics, trained models and five charts.
+Best models: Linear Regression and Logistic Regression
+Next command: python predict_demo.py
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
