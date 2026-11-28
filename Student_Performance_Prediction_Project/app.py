@@ -110,7 +110,7 @@ if data_path.exists():
     b.metric("Average Final Score", f"{df['final_score'].mean():.2f}")
     c.metric("Pass Percentage", f"{df['result'].mean() * 100:.1f}%")
     with st.expander("Preview generated student dataset"):
-        st.dataframe(df.head(10), use_container_width=True)
+       st.dataframe(df, use_container_width=True, height=500)
 else:
     st.warning("Dataset not found. Run `python ml_run.py` to generate it.")
 
