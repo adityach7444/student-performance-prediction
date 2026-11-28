@@ -135,8 +135,9 @@ for start in range(0, len(chart_files), 2):
 results_path = OUT / "results.json"
 if results_path.exists():
     with st.expander("View model evaluation metrics"):
-        metrics = pd.read_json(results_path)
-        st.json(metrics.to_dict())
+       import json
+metrics = json.loads(results_path.read_text(encoding="utf-8"))
+st.json(metrics)
 
 st.divider()
 st.caption("Developed as a Python for Data Science mini project | Student Performance Prediction")
